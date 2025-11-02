@@ -1,7 +1,16 @@
----
-layout: home
+layout: default
 title: "Home"
 ---
 
-Welcome! I’m documenting my learning path (DevOps, M365, networking, security).
-New posts appear below.
+# Mehmood’s Dev Blog
+
+Welcome! New posts below.
+
+<ul>
+{% for post in site.posts %}
+  <li>
+    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    <small> — {{ post.date | date: "%Y-%m-%d" }}</small>
+  </li>
+{% endfor %}
+</ul>
